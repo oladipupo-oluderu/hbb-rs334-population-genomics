@@ -52,7 +52,7 @@ Held-out test set of 501 people, overall accuracy 0.93.
 | EUR | 0.81 | 0.94 | 0.87 | 101 |
 | SAS | 0.97 | 1.00 | 0.98 | 98 |
 
-The model separates AFR, EAS and SAS almost perfectly. The weak spot is AMR (recall 0.59), the admixed group, which is mostly confused with EUR (see the confusion matrix).
+The model separates AFR, EAS and SAS almost perfectly. The weak spot is AMR (recall 0.59), the admixed group: 22 of the 28 misclassified AMR individuals were predicted as EUR, consistent with many AMR individuals carrying substantial European ancestry.
 
 ![Confusion matrix](results/confusion_matrix.png)
 
