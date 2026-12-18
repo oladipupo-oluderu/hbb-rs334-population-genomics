@@ -146,4 +146,4 @@ Author: Oluderu Oladipupo Ademola, 0009-0005-6223-7
 
 Archive: DOI: 10.5281/zenodo.25368587
 
-License: 
+License: MIT
