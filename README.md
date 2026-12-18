@@ -142,5 +142,5 @@ The loader connects as user `postgres` to `127.0.0.1` and asks for the password 
 1000 Genomes Project Consortium (2015). A global reference for human genetic variation. *Nature* 526, 68-74.
 
 Author: [Oluderu Oladipupo Ademola, 0009-0005-6223-7]
-Archive: [TODO: Zenodo DOI badge after the first release]
+Archive: [ DOI: 10.5281/zenodo.25368587]
 License: [TODO: choose a license, e.g. MIT]
