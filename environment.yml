@@ -1,0 +1,15 @@
+name: hbb-genomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - htslib
+  - bcftools
+  - numpy
+  - pandas
+  - scikit-allel
+  - scikit-learn
+  - matplotlib
+  - psycopg2
+  - ipykernel
