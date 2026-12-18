@@ -1,4 +1,5 @@
-# Tracking the Sickle Allele: A Reproducible Population Genomics Pipeline for the HBB Locus (rs334) Using 1000 Genomes Data
+# Tracking the Sickle Allele: A Reproducible Population Genomics Pipeline for the HBB Locus (rs334) Using 1000 Genomes Data <img width="193" height="20" alt="image" src="https://github.com/user-attachments/assets/7f565970-2156-4d1f-b616-6551c60df709" />
+
 
 A small, end-to-end pipeline that pulls the *HBB* region from the 1000 Genomes Project, stores genotypes in PostgreSQL, measures the frequency of the sickle cell allele (rs334) in 26 populations, and uses chromosome 22 genotypes to study population structure and train an ancestry classifier.
 
